@@ -1,16 +1,14 @@
-## Hi there 👋
+## Prayagraj Namdev
 
-<!--
-**prayagraj44/prayagraj44** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Platform Engineer at Electronic Arts, working on LLMs, RAG and AI agents. Before that, Senior Consultant at Deloitte. Around eight years in backend and cloud.
 
-Here are some ideas to get you started:
+I write up what I learn at **[prayag.me](https://prayag.me)**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Latest:** [What actually happens when I type ssh or open https://](https://prayag.me/notes/network-and-identity/)
+SSH asks "Are you sure?" and HTTPS never does. What TLS and SSH do underneath, and where every key lives and dies.
+
+**Find me**
+- Site: [prayag.me](https://prayag.me)
+- LinkedIn: [prayagraj-namdev](https://www.linkedin.com/in/prayagraj-namdev)
+- Topmate: [prayagraj_namdev](https://topmate.io/prayagraj_namdev/)
+- Email: [hello@prayag.me](mailto:hello@prayag.me)
